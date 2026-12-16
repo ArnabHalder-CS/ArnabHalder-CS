@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://arnabhalder-cs.github.io/"><img src="https://img.shields.io/badge/Portfolio-arnabhalder--cs.github.io-0ea5e9?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/arnabhalder04"><img src="https://img.shields.io/badge/LinkedIn-arnabhalder04-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <a href="https://be-a-mastermind.onrender.com/"><img src="https://img.shields.io/badge/Showcase-BE_A_MASTERMIND-e11d48?style=for-the-badge" alt="BE A MASTERMIND Showcase" /></a>
   <a href="https://rockbank-academy.onrender.com/"><img src="https://img.shields.io/badge/Live_Cyber_Range-Launch_Online-22c55e?style=for-the-badge" alt="Launch Online Cyber Range" /></a>
   <a href="mailto:beamastermind.l4b@gmail.com"><img src="https://img.shields.io/badge/Email-beamastermind.l4b%40gmail.com-f97316?style=for-the-badge" alt="Email" /></a>
