@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Arnab Halder 👋</h1>
 <p align="center">
   <strong>Cybersecurity &amp; Ethical Hacking Student • AppSec &amp; Python Developer • Mumbai, India</strong><br />
-  Creator &amp; Lead Developer of <a href="https://be-a-mastermind.onrender.com/"><strong>BE A MASTERMIND — ROCK BANK LAB 2.0</strong></a>
+  Creator &amp; Lead Developer of <a href="https://be-a-mastermind.onrender.com/"><strong>BE A MASTERMIND — Cyber Academy &amp; Range</strong></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 ### About Me
 - 🎓 Pursuing **B.Sc. Information Technology (B.Sc. I.T.)** at **Elphinstone College, Mumbai** while completing **Cyber Security & Ethical Hacking with Gen AI** at **IT Vedant**.
 - 🛡️ Focused on **Web Application Security (OWASP Top 10)**, **Offensive & Defensive Security Engineering**, **Python/Flask**, and **Network Architecture**.
-- 🚀 Built and deployed [**BE A MASTERMIND — ROCK BANK LAB 2.0**](https://be-a-mastermind.onrender.com/), a 100% browser-based ethical hacking academy & vulnerable banking cyber range backed by 73 automated security tests.
+- 🚀 Built and deployed [**BE A MASTERMIND Cyber Academy**](https://be-a-mastermind.onrender.com/), a 100% browser-based multi-range cybersecurity academy (62+ Red Team &amp; SOC Blue Team labs across Banking, E-Commerce, Enterprise SSO &amp; Phishing Forensics) backed by 76+ automated tests.
 
 ---
 
@@ -25,7 +25,7 @@
 
 | Project | Highlights | Links |
 | :--- | :--- | :--- |
-| **BE A MASTERMIND — ROCK BANK LAB 2.0** | 20-challenge OWASP web pentesting banking range (`/bank`) + hardened Student Academy (`bcrypt`, CSP, L7 Flood Shield, Virtual Waiting Room, PostgreSQL, QR/Code-128 HMAC Certificates) | [Showcase](https://be-a-mastermind.onrender.com/) · [Live Lab](https://rockbank-academy.onrender.com/) · [Repo](https://github.com/ArnabHalder-CS/rock-bank-lab) |
+| **BE A MASTERMIND — Cyber Academy** | 62-module multi-range security academy (`/bank` Banking, `/shop` E-Commerce SSRF/CSRF/GraphQL, `/corp` SSO/SSTI/SAML, `/soc` Phishing Defense) + Proctored Role Exams &amp; Hardened Platform (`bcrypt`, session-only auth, CSP, L7 Shield, PostgreSQL, QR/Code-128 HMAC Certs) | [Showcase](https://be-a-mastermind.onrender.com/) · [Live Academy](https://rockbank-academy.onrender.com/) · [Repo](https://github.com/ArnabHalder-CS/rock-bank-lab) |
 | **Night Hunter — Cybersecurity Toolkit** | Multi-algorithm cryptographic hashing (`MD5`/`SHA-256`/`SHA-512`/`BLAKE2`), password entropy auditor, phishing URL analyzer & Nmap/Scapy network scanner | [Repo](https://github.com/ArnabHalder-CS/Night-Hunter) |
 | **Digital Footprint Analyzer** | Python & Flask OSINT tool for automated username reconnaissance, IP inspection & footprint classification | [Repo](https://github.com/ArnabHalder-CS/digital-footprint-analyzer) |
 | **College Campus LAN Network** | Multi-tier Cisco Packet Tracer enterprise network topology with DHCP, OSPF dynamic routing & switching | [Repo](https://github.com/ArnabHalder-CS/COLLEGE-CAMPUS-LAN-NETWORK) |
